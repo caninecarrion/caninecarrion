@@ -36,7 +36,7 @@ Dungeons & Dragons
 WRITING:
 Open to most ships, including crack-- Worst case scenario we can find something else with similar characters, I've got a lot of muses!!
 
-GENSHIN MUSES: Flins, Regrator, Kaeya, Childe, Durin, Mitya, Zhongli, Cyno, Ororon
+GENSHIN MUSES: Flins, Regrator, Kaeya, Childe, Durin, Mitya, Zhongli, Cyno, Ororon, Lohen
 
 HSR MUSES: Dan Heng, Blade, Aventurine, Mydei, Jing Yuan, Ashveil, Jiaoqiu
 
